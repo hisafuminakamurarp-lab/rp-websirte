@@ -143,3 +143,7 @@
   .v2-hero-photo{background:linear-gradient(rgba(7,16,31,.78),rgba(7,16,31,.95)),url(img/hero-tokyo-night.jpg) center/cover no-repeat!important}
 }
 .v2-co.v2-co-solo{grid-template-columns:1fr;max-width:760px}
+/* footer: staff link */
+.f-col a.f-staff{margin-top:.6em;font-size:.76rem;color:var(--s3)}
+.f-col a.f-staff span{font-size:.85em;margin-left:.3em}
+.f-col a.f-staff:hover{color:var(--gold)}
