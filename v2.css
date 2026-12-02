@@ -1,0 +1,119 @@
+/* ROCK PTARMIGAN v2 — career design company (HOME / BUSINESS / CAREER) */
+
+/* section intro used on HOME: text left, link right */
+.v2-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+.v2-intro .sec-lede{max-width:none}
+.v2-intro .sec-lede p{margin-bottom:1em}
+.v2-more{display:inline-flex;align-items:center;gap:.7em;margin-top:2rem;font-family:var(--serif);font-size:.9rem;letter-spacing:.16em;color:var(--gold);border-bottom:1px solid rgba(205,189,136,.4);padding-bottom:.3em;transition:color .3s,border-color .3s}
+.v2-more:hover{color:var(--s0);border-color:var(--s0)}
+.v2-more .arw{font-family:var(--eng);transition:transform .35s}
+.v2-more:hover .arw{transform:translateX(.35em)}
+
+/* hero: three destinations */
+.v2-hero-nav{margin-top:2.8em;display:flex;flex-wrap:wrap;gap:1rem}
+.v2-hero-nav a{display:flex;flex-direction:column;gap:.25em;min-width:11.5em;padding:1em 1.4em;border:1px solid var(--bord2);background:rgba(7,16,31,.45);transition:border-color .35s,background .35s}
+.v2-hero-nav a:hover{border-color:var(--gold);background:rgba(200,184,130,.08)}
+.v2-hero-nav .en{font-family:var(--eng);font-style:italic;font-size:1.15rem;color:var(--s0);letter-spacing:.06em}
+.v2-hero-nav .ja{font-size:.75rem;letter-spacing:.14em;color:var(--gold)}
+
+/* philosophy quote block on HOME */
+.v2-phil{border-left:1px solid rgba(205,189,136,.45);padding-left:2rem}
+.v2-phil .q{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.1em;color:var(--s0);line-height:1.8}
+.v2-phil .q em{font-style:normal;color:var(--gold)}
+.v2-phil dl{margin-top:1.6rem;display:grid;grid-template-columns:auto 1fr;gap:.7em 1.2em;font-size:.92rem}
+.v2-phil dt{font-family:var(--serif);color:var(--gold);letter-spacing:.12em}
+.v2-phil dd{color:var(--s2)}
+.v2-mission{margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--border)}
+.v2-mission .lbl{font-family:var(--mono);font-size:max(.62rem,10px);letter-spacing:.3em;color:var(--s3);text-transform:uppercase}
+.v2-mission p.m{font-family:var(--serif);font-size:clamp(1.1rem,1.9vw,1.35rem);letter-spacing:.08em;color:var(--s0);margin-top:.6em}
+
+/* business definition card */
+.v2-biz{border:1px solid var(--bord2);background:linear-gradient(160deg,var(--deep),var(--mid));padding:2.4em 2.2em}
+.v2-biz .tag{font-family:var(--eng);font-style:italic;font-size:1.6rem;color:var(--s0)}
+.v2-biz .tag small{display:block;font-family:var(--serif);font-style:normal;font-size:.8rem;letter-spacing:.2em;color:var(--gold);margin-top:.3em}
+.v2-biz ul{list-style:none;margin-top:1.6em;display:flex;flex-direction:column;gap:.8em}
+.v2-biz li{display:flex;gap:.9em;align-items:baseline;color:var(--s1);font-size:.95rem}
+.v2-biz li::before{content:'—';color:var(--gold);font-family:var(--eng)}
+.v2-biz p.note{margin-top:1.6em;color:var(--s2);font-size:.85rem;line-height:1.95}
+
+/* growth ladder */
+.v2-ladder{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:3rem;position:relative}
+.v2-ladder li{position:relative;padding:1.8em 1.2em 1.6em;border:1px solid var(--border);background:var(--ink);margin-left:-1px}
+.v2-ladder li:first-child{margin-left:0}
+.v2-ladder li:nth-child(1){margin-top:4rem}
+.v2-ladder li:nth-child(2){margin-top:3rem}
+.v2-ladder li:nth-child(3){margin-top:2rem}
+.v2-ladder li:nth-child(4){margin-top:1rem}
+.v2-ladder li:nth-child(5){margin-top:0;border-color:rgba(205,189,136,.45);background:linear-gradient(160deg,var(--deep),var(--mid))}
+.v2-ladder .st{font-family:var(--eng);font-style:italic;font-size:.85rem;color:var(--gold);letter-spacing:.08em}
+.v2-ladder b{display:block;font-family:var(--serif);font-weight:400;font-size:1.08rem;letter-spacing:.08em;color:var(--s0);margin:.5em 0 .6em;line-height:1.6}
+.v2-ladder p{font-size:.82rem;line-height:1.85;color:var(--s2)}
+.v2-ladder-note{margin-top:1.8rem;font-size:.82rem;color:var(--s3);line-height:1.9}
+
+/* recruit band */
+.v2-recruit{background:linear-gradient(120deg,var(--mid),var(--deep) 60%,var(--ink));border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.v2-recruit .inner{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.v2-recruit .facts{list-style:none;display:flex;flex-direction:column;gap:.9em}
+.v2-recruit .facts li{display:flex;justify-content:space-between;gap:1em;border-bottom:1px solid var(--border);padding-bottom:.7em;font-size:.9rem}
+.v2-recruit .facts span:first-child{color:var(--s3);letter-spacing:.1em}
+.v2-recruit .facts span:last-child{color:var(--s0);text-align:right}
+
+/* company mini table + group */
+.v2-co{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.v2-co dl{display:grid;grid-template-columns:6.5em 1fr;border-top:1px solid var(--border)}
+.v2-co dt,.v2-co dd{padding:1em 0;border-bottom:1px solid var(--border);font-size:.9rem}
+.v2-co dt{color:var(--s3);letter-spacing:.12em}
+.v2-co dd{color:var(--s1)}
+.v2-group{list-style:none;display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border)}
+.v2-group li{background:var(--ink);padding:1.2em 1.4em}
+.v2-group b{font-family:var(--serif);font-weight:400;color:var(--s0);letter-spacing:.06em}
+.v2-group span{display:block;margin-top:.3em;font-size:.82rem;color:var(--s2)}
+
+/* contact: two doors */
+.v2-doors{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;text-align:left}
+.v2-doors a{display:block;border:1px solid var(--bord2);padding:2em 2em 1.8em;background:rgba(7,16,31,.5);transition:border-color .35s,transform .35s}
+.v2-doors a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.v2-doors .en{font-family:var(--eng);font-style:italic;font-size:1.5rem;color:var(--s0)}
+.v2-doors b{display:block;font-family:var(--serif);font-weight:400;color:var(--gold);letter-spacing:.14em;margin:.3em 0 .8em}
+.v2-doors p{font-size:.86rem;color:var(--s2);line-height:1.9}
+.v2-doors .go{display:inline-block;margin-top:1.2em;font-family:var(--serif);font-size:.85rem;letter-spacing:.14em;color:var(--s0)}
+
+/* business page: value list, relation diagram */
+.v2-values{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.v2-values li{border:1px solid var(--border);background:var(--ink);padding:2em 1.8em}
+.v2-values .k{font-family:var(--serif);font-size:1.15rem;letter-spacing:.2em;color:var(--s0)}
+.v2-values .k small{font-family:var(--eng);font-style:italic;font-size:.85rem;letter-spacing:.06em;color:var(--gold);margin-left:.8em}
+.v2-values p{margin-top:1em;font-size:.88rem;line-height:1.95;color:var(--s2)}
+.v2-cycle{display:grid;grid-template-columns:1fr auto 1fr;gap:1.5rem;align-items:center;margin-top:3rem}
+.v2-cycle .node{border:1px solid var(--bord2);padding:2em 1.8em;background:linear-gradient(160deg,var(--deep),var(--mid));text-align:center}
+.v2-cycle .node .en{font-family:var(--eng);font-style:italic;font-size:1.5rem;color:var(--s0)}
+.v2-cycle .node b{display:block;font-family:var(--serif);font-weight:400;color:var(--gold);letter-spacing:.16em;margin:.3em 0 .9em}
+.v2-cycle .node p{font-size:.86rem;color:var(--s2);line-height:1.9}
+.v2-cycle .arrows{display:flex;flex-direction:column;gap:1.4rem;align-items:center;font-size:.78rem;letter-spacing:.12em;color:var(--s3);text-align:center}
+.v2-cycle .arrows span::before{display:block;font-family:var(--eng);font-size:1.4rem;color:var(--gold);line-height:1}
+.v2-cycle .arrows span:first-child::before{content:'→'}
+.v2-cycle .arrows span:last-child::before{content:'←'}
+.v2-cycle-result{margin-top:2rem;text-align:center;font-family:var(--serif);font-size:clamp(1.05rem,1.8vw,1.3rem);letter-spacing:.1em;color:var(--s0)}
+.v2-cycle-result em{font-style:normal;color:var(--gold)}
+
+@media(max-width:960px){
+  .v2-ladder{grid-template-columns:1fr;gap:.8rem}
+  .v2-ladder li,.v2-ladder li:nth-child(n){margin:0 0 0 calc(var(--i,0)*1rem);margin-top:0}
+  .v2-ladder li:nth-child(1){--i:0}.v2-ladder li:nth-child(2){--i:1}.v2-ladder li:nth-child(3){--i:2}.v2-ladder li:nth-child(4){--i:3}.v2-ladder li:nth-child(5){--i:4}
+}
+@media(max-width:860px){
+  .v2-intro,.v2-recruit .inner,.v2-co,.v2-doors{grid-template-columns:1fr;gap:2.2rem}
+  .v2-values{grid-template-columns:1fr}
+  .v2-cycle{grid-template-columns:1fr}
+  .v2-cycle .arrows{flex-direction:row;justify-content:center;gap:2.4rem}
+  .v2-cycle .arrows span:first-child::before{content:'↓'}
+  .v2-cycle .arrows span:last-child::before{content:'↑'}
+  .v2-phil{padding-left:1.2rem}
+  .v2-hero-nav a{min-width:0;flex:1 1 9em}
+}
+@media(max-width:480px){
+  .v2-ladder li:nth-child(n){margin-left:calc(var(--i,0)*.5rem)}
+  .v2-phil dl{grid-template-columns:1fr;gap:.2em}
+  .v2-phil dd{margin-bottom:.6em}
+}
+.cta .cta-label span{white-space:nowrap}
