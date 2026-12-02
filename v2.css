@@ -130,7 +130,7 @@
 .v2-hero-photo::before{display:none!important}
 .phero.ph-photo{background-size:cover!important;background-repeat:no-repeat!important}
 .phero.ph-business{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.55) 100%),url(img/business-future.jpg)!important;background-position:center,center 40%!important}
-.phero.ph-recruit{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 45%,rgba(7,16,31,.5) 100%),url(img/recruit-team.jpg)!important;background-position:center,center 40%!important}
+.phero.ph-recruit{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 45%,rgba(7,16,31,.5) 100%),url(img/recruit-future.jpg)!important;background-position:center,center 40%!important}
 .phero.ph-company{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.6) 100%),url(img/company-office.jpg)!important;background-position:center,center 45%!important}
 .ph-photo .watermark{opacity:.35}
 .v2-bg-notebook{background:linear-gradient(rgba(7,16,31,.9),rgba(7,16,31,.94)),url(img/growth-notebook.jpg) center/cover no-repeat!important}
@@ -141,7 +141,7 @@
 @media(max-width:860px){
   .phero.ph-photo{background-image:none}
   .phero.ph-business{background-image:linear-gradient(rgba(7,16,31,.9),rgba(7,16,31,.94)),url(img/business-future.jpg)!important}
-    .phero.ph-recruit{background-image:linear-gradient(rgba(7,16,31,.86),rgba(7,16,31,.95)),url(img/recruit-team.jpg)!important}
+    .phero.ph-recruit{background-image:linear-gradient(rgba(7,16,31,.86),rgba(7,16,31,.95)),url(img/recruit-future.jpg)!important}
   .phero.ph-company{background-image:linear-gradient(rgba(7,16,31,.88),rgba(7,16,31,.95)),url(img/company-office.jpg)!important}
   .v2-hero-photo{background:linear-gradient(rgba(7,16,31,.78),rgba(7,16,31,.95)),url(img/hero-tokyo-night.jpg) center/cover no-repeat!important}
 }
