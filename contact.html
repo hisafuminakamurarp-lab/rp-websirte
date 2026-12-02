@@ -202,7 +202,7 @@ footer{border-top:1px solid var(--border);padding:4.5rem 6vw 3rem;background:var
         </div>
         <div class="fg"><label class="fl" for="fe">メールアドレス<span class="freq">*</span></label><input class="fi" id="fe" name="email" type="email" autocomplete="email" placeholder="example@email.com" required></div>
         <div class="fg"><label class="fl" for="ft">お問い合わせ種別<span class="freq">*</span></label>
-          <select class="fi" id="ft" name="お問い合わせ種別" required><option value="" disabled selected>選択してください</option><optgroup label="法人のお客様"><option>プロモーション・販売促進のご相談</option><option>お取引・協業のご相談</option><option>商材・サービスのお取り扱い依頼</option><option>営業・ご提案</option></optgroup><optgroup label="採用"><option>採用・入社について</option></optgroup><optgroup label="個人のお客様"><option>FP相談（家計・資産形成・住まい）</option><option>キャリア相談（キャリア設計・転職・独立）</option><option>サービスについての質問</option></optgroup><optgroup label="その他"><option>取材・メディア掲載について</option><option>その他</option></optgroup></select>
+          <select class="fi" id="ft" name="お問い合わせ種別" required><option value="" disabled selected>選択してください</option><optgroup label="法人のお客様"><option>プロモーション・販売促進のご相談</option><option>お取引・協業のご相談</option><option>商材・サービスのお取り扱い依頼</option><option>営業・ご提案</option></optgroup><optgroup label="採用"><option>採用・入社について</option></optgroup><optgroup label="その他"><option>取材・メディア掲載について</option><option>その他</option></optgroup></select>
         </div>
         <div class="fg"><label class="fl" for="fm">お問い合わせ内容<span class="freq">*</span></label><textarea class="fi" id="fm" name="お問い合わせ内容" placeholder="お問い合わせ内容をご記入ください" required></textarea></div>
         <p class="fnote">※ ご入力いただいた個人情報は、プライバシーポリシーに基づき適切に取り扱います。</p>
@@ -253,9 +253,9 @@ document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>doc
 // Formspree AJAX送信
 const form = document.getElementById("form-body");
 const submitBtn = form.querySelector(".fsub");
-// ?type=recruit / fp / career で種別を自動選択
+// ?type=recruit で種別を自動選択
 {
-  const TYPE_LABEL = { recruit: "採用・入社について", fp: "FP相談（家計・資産形成・住まい）", career: "キャリア相談（キャリア設計・転職・独立）" };
+  const TYPE_LABEL = { recruit: "採用・入社について" };
   const label = TYPE_LABEL[new URLSearchParams(location.search).get("type")];
   if (label) {
     const sel = document.getElementById("ft");
