@@ -338,3 +338,14 @@
 .rc-fig{margin-bottom:1.6rem}
 .pos-fig{margin-bottom:1.6rem;aspect-ratio:16/9}
 .pos-fig img{object-position:center 30%}
+/* ライフデザイン図（2026-12-03 修正後の構造：Our Purpose → Life Design） */
+.bz-ld-wrap{max-width:860px;margin:3rem auto 0;display:flex;flex-direction:column;align-items:center}
+.bz-ld-wrap .bz-ld{margin:0;width:100%}
+.bz-purpose{text-align:center;padding:.6em 1em 0}
+.bz-purpose b{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;letter-spacing:.12em;color:var(--s0);margin:.3em 0 .2em}
+.bz-purpose p{font-size:.88rem;color:var(--s2)}
+.bz-up{margin:1.2rem 0}
+.bz-ld-future li{border-style:solid;padding:1.1em .9em 1.2em;color:var(--s2)}
+.bz-ld-future li .pt-en{font-size:.82rem}
+.bz-ld-future li b{display:block;font-family:var(--serif);font-weight:400;font-size:1rem;letter-spacing:.08em;color:var(--s0);margin:.25em 0 .2em}
+.bz-ld-future li p{font-family:var(--sans);font-size:.8rem;letter-spacing:.04em;color:var(--s2)}
