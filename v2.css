@@ -147,3 +147,4 @@
   .phero.ph-company{background-image:linear-gradient(rgba(7,16,31,.88),rgba(7,16,31,.95)),url(img/company-office.jpg)!important}
   .v2-hero-photo{background:linear-gradient(rgba(7,16,31,.78),rgba(7,16,31,.95)),url(img/hero-tokyo-night.jpg) center/cover no-repeat!important}
 }
+.v2-co.v2-co-solo{grid-template-columns:1fr;max-width:760px}
