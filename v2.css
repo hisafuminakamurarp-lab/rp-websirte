@@ -117,3 +117,7 @@
   .v2-phil dd{margin-bottom:.6em}
 }
 .cta .cta-label span{white-space:nowrap}
+.v2-group-label{font-family:var(--mono);font-size:max(.62rem,10px);letter-spacing:.3em;color:var(--s3);text-transform:uppercase;margin-bottom:1em}
+/* related companies: two cards */
+.group .grp-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.group .grp-grid{grid-template-columns:1fr}}
