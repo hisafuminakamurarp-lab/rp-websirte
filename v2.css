@@ -129,7 +129,7 @@
   url(img/hero-tokyo-night.jpg) center 60%/cover no-repeat!important}
 .v2-hero-photo::before{display:none!important}
 .phero.ph-photo{background-size:cover!important;background-repeat:no-repeat!important}
-.phero.ph-business{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.55) 100%),url(img/business-handshake.jpg)!important;background-position:center,center 40%!important}
+.phero.ph-business{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.55) 100%),url(img/business-future.jpg)!important;background-position:center,center 40%!important}
 .phero.ph-recruit{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 45%,rgba(7,16,31,.5) 100%),url(img/recruit-team.jpg)!important;background-position:center,center 40%!important}
 .phero.ph-company{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.6) 100%),url(img/company-office.jpg)!important;background-position:center,center 45%!important}
 .ph-photo .watermark{opacity:.35}
@@ -140,7 +140,7 @@
 .v2-fig img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) brightness(.9)}
 @media(max-width:860px){
   .phero.ph-photo{background-image:none}
-  .phero.ph-business{background-image:linear-gradient(rgba(7,16,31,.9),rgba(7,16,31,.94)),url(img/business-handshake.jpg)!important}
+  .phero.ph-business{background-image:linear-gradient(rgba(7,16,31,.9),rgba(7,16,31,.94)),url(img/business-future.jpg)!important}
     .phero.ph-recruit{background-image:linear-gradient(rgba(7,16,31,.86),rgba(7,16,31,.95)),url(img/recruit-team.jpg)!important}
   .phero.ph-company{background-image:linear-gradient(rgba(7,16,31,.88),rgba(7,16,31,.95)),url(img/company-office.jpg)!important}
   .v2-hero-photo{background:linear-gradient(rgba(7,16,31,.78),rgba(7,16,31,.95)),url(img/hero-tokyo-night.jpg) center/cover no-repeat!important}
@@ -243,3 +243,92 @@
 .biz-node{text-align:center;border:1px solid var(--bord2);background:var(--ink);padding:1em 1.2em;font-family:var(--serif);font-size:1.05rem;letter-spacing:.14em;color:var(--s0)}
 .biz-node .pt-en{display:block;font-family:var(--eng);font-style:italic;font-size:.82rem;letter-spacing:.12em;color:var(--gold);margin-bottom:.25em}
 .biz-goal{border-color:rgba(205,189,136,.6);background:linear-gradient(160deg,var(--mid),var(--deep))}
+
+/* ---------- BUSINESS（2026-12-03 再設計） ---------- */
+.phero .bz-hero-key{font-family:var(--serif);font-size:clamp(1.05rem,1.8vw,1.3rem);letter-spacing:.12em;color:var(--s0);margin-bottom:.9em}
+.v2-funcs .fn-methods{margin-top:1.1em;padding-top:.9em;border-top:1px solid var(--border);font-size:.78rem;color:var(--s1);line-height:1.8}
+.v2-funcs .fn-methods span{display:block;font-family:var(--mono);font-size:max(.56rem,9.5px);letter-spacing:.2em;color:var(--gold);margin-bottom:.3em}
+.bz-areas .fn-tag{color:var(--gold);border-color:rgba(205,189,136,.5)}
+.bz-lede{max-width:44em}
+.bz-lede p{margin-bottom:1em}
+.bz-cycle-note{margin-top:1.6rem;text-align:center;font-family:var(--serif);font-size:.95rem;letter-spacing:.14em;color:var(--gold)}
+.bz-poss{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3rem}
+.bz-poss li{border:1px solid var(--bord2);background:linear-gradient(160deg,var(--deep),var(--ink));padding:1.8em 1.5em 1.9em}
+.bz-poss b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.08em;color:var(--s0);margin:.5em 0 .6em;line-height:1.6}
+.bz-poss p{font-size:.84rem;line-height:1.9;color:var(--s2)}
+.bz-poss-close{margin:3.4rem auto 0;max-width:40em;text-align:center;font-family:var(--serif);font-size:clamp(1rem,1.7vw,1.2rem);line-height:2.1;letter-spacing:.08em;color:var(--s1)}
+.bz-poss-close em{font-style:normal;color:var(--gold)}
+@media(max-width:1100px){.bz-poss{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.bz-poss{grid-template-columns:1fr}}
+/* BUSINESS：社内雇用制度・人を勝たせる・ライフデザイン */
+.v2-biz .biz-base{margin-top:1.8em;padding-top:1.2em;border-top:1px solid rgba(205,189,136,.35);font-family:var(--serif);font-size:1rem;letter-spacing:.12em;color:var(--s0)}
+.v2-biz .biz-base span{display:block;font-family:var(--mono);font-size:max(.56rem,9.5px);letter-spacing:.22em;color:var(--gold);margin-bottom:.4em;text-transform:uppercase}
+.v2-biz .biz-base small{display:block;margin-top:.3em;font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--s3)}
+.es-key{font-family:var(--serif);font-size:clamp(1rem,1.6vw,1.15rem);letter-spacing:.08em;color:var(--gold);margin-top:1.4em}
+.es-table{width:100%;border-collapse:collapse;font-size:.84rem}
+.es-table caption{caption-side:top;text-align:left;font-family:var(--serif);font-size:.95rem;letter-spacing:.1em;color:var(--s0);padding-bottom:1em}
+.es-table th,.es-table td{border-bottom:1px solid var(--border);padding:.85em .7em;text-align:left;vertical-align:top;line-height:1.7}
+.es-table thead th{font-family:var(--mono);font-size:max(.58rem,9.5px);letter-spacing:.14em;color:var(--s3);font-weight:400;border-bottom:1px solid var(--bord2)}
+.es-table thead th:last-child{color:var(--gold)}
+.es-table tbody th{font-family:var(--serif);font-weight:400;color:var(--s1);white-space:nowrap;letter-spacing:.06em}
+.es-table td{color:var(--s3)}
+.es-table td:last-child{color:var(--s0);background:rgba(205,189,136,.05)}
+.es-note{margin-top:1.2em;font-size:.8rem;line-height:1.9;color:var(--s3)}
+.bz-poss7{grid-template-columns:repeat(4,1fr)}
+.bz-poss7 b{font-size:1rem}
+.bz-life{max-width:46em;margin:4.4rem auto 2.4rem;text-align:center;border-top:1px solid rgba(205,189,136,.35);padding-top:2.4rem}
+.bz-life-title{font-family:var(--serif);font-size:clamp(1.2rem,2.2vw,1.6rem);letter-spacing:.1em;color:var(--s0);margin:.2em 0 .9em}
+.bz-life-title em{font-style:normal;color:var(--gold)}
+.bz-life p:last-child{font-size:.9rem;line-height:2.1;color:var(--s2);text-align:left}
+@media(max-width:860px){.es-table{font-size:.8rem}.es-table th,.es-table td{padding:.75em .45em}}
+@media(max-width:1100px){.bz-poss7{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.bz-poss7{grid-template-columns:1fr}}
+@media(max-width:600px){.bz-poss7{grid-template-columns:1fr 1fr;gap:.7rem}.bz-poss7 li{padding:1.2em 1em 1.3em}.bz-poss7 b{font-size:.92rem;letter-spacing:.04em}.bz-poss7 p{font-size:.76rem;line-height:1.75}}
+/* BUSINESS：全体構造図・人を勝たせる・ライフデザイン図 */
+.bz-master{max-width:860px}
+.bz-master .bz-top{max-width:560px}
+.bz-es{max-width:640px}
+.bz-es-areas{list-style:none;margin-top:1.1em;padding-top:1em;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:.35em;font-family:var(--serif);font-size:.92rem;letter-spacing:.08em;color:var(--s1)}
+.bz-plain{text-align:center;padding:.6em 1em}
+.bz-plain b{display:block;font-family:var(--serif);font-weight:400;font-size:1.15rem;letter-spacing:.1em;color:var(--s0);margin:.3em 0 .25em}
+.bz-plain p{font-size:.86rem;color:var(--s2)}
+.bz-ways li{text-align:center}
+.bz-vc{max-width:640px}
+.bz-cyc{font-size:1.6rem}
+.bz-win{max-width:760px;margin:3rem auto 0;border:1px solid var(--bord2);background:linear-gradient(160deg,var(--deep),var(--ink));padding:2.4em 2.4em 2em}
+.bz-win-head{text-align:center;padding-bottom:1.4em;margin-bottom:1.6em;border-bottom:1px solid var(--border)}
+.bz-win-head b{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;letter-spacing:.16em;color:var(--s0)}
+.bz-win-head p{font-size:.86rem;color:var(--s2);margin-top:.3em}
+.bz-win ul{list-style:none;display:flex;flex-direction:column;gap:1.2em}
+.bz-win li{display:flex;align-items:center;gap:1.2em}
+.wn-ico{flex:none;width:3rem;height:3rem;display:flex;align-items:center;justify-content:center;border:1px solid rgba(205,189,136,.35);background:var(--ink);color:var(--gold)}
+.wn-ico svg{width:1.3rem;height:1.3rem}
+.bz-win li b{display:block;font-family:var(--serif);font-weight:400;font-size:1.02rem;letter-spacing:.08em;color:var(--s0)}
+.bz-win li p{font-size:.84rem;color:var(--s2);line-height:1.7;margin-top:.15em}
+.bz-ld{max-width:860px;margin:3rem auto 0;border:1px solid var(--bord2);padding:2.4em 2.2em 1.8em;text-align:center;background:rgba(7,16,31,.4)}
+.bz-ld-title{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;letter-spacing:.16em;color:var(--s0);margin-top:.2em}
+.bz-ld-sub{font-size:.88rem;color:var(--s2);margin-bottom:1.6em}
+.bz-ld-core{border:1px solid rgba(205,189,136,.6);background:linear-gradient(160deg,var(--mid),var(--deep));padding:1.4em 1.2em}
+.bz-ld-core span{display:block;font-size:.78rem;letter-spacing:.1em;color:var(--gold)}
+.bz-ld-core b{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;letter-spacing:.14em;color:var(--s0);margin:.3em 0 .2em}
+.bz-ld-core p{font-size:.86rem;color:var(--s2)}
+.bz-ld-future{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:.8rem}
+.bz-ld-future li{border:1px dashed var(--bord2);padding:1em .8em;font-family:var(--serif);font-size:.92rem;letter-spacing:.08em;color:var(--s2)}
+.bz-ld-note{margin-top:1.2em;font-size:.8rem;letter-spacing:.1em;color:var(--s3)}
+@media(max-width:600px){
+  .bz-win{padding:1.8em 1.2em 1.5em}
+  .bz-win li{gap:.9em}
+  .wn-ico{width:2.6rem;height:2.6rem}
+  .bz-ld{padding:1.8em 1.1em 1.4em}
+  .bz-ld-future{grid-template-columns:1fr}
+  .bz-ways{grid-template-columns:1fr}
+}
+.es-fig{margin-top:2.2rem}
+/* 商談・打合せの写真（2026-12-03 ユーザー提供） */
+.phero.ph-contact{background-image:linear-gradient(90deg,rgba(7,16,31,.96) 0%,rgba(7,16,31,.86) 48%,rgba(7,16,31,.55) 100%),url(img/contact-handshake.jpg)!important;background-position:center,center 35%!important}
+@media(max-width:860px){.phero.ph-contact{background-image:linear-gradient(rgba(7,16,31,.88),rgba(7,16,31,.95)),url(img/contact-handshake.jpg)!important}}
+.bz-wide{aspect-ratio:21/8;margin:2.4rem 0 0}
+.bz-wide img{object-position:center 40%}
+.bz-win-fig{max-width:760px;margin:3rem auto 0;aspect-ratio:21/9}
+.bz-win-fig + .bz-win{margin-top:1.5rem}
+@media(max-width:600px){.bz-wide,.bz-win-fig{aspect-ratio:16/9}}
