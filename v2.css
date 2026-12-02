@@ -232,3 +232,7 @@
   .lc-steps{grid-template-columns:1fr;gap:1.4rem}
   .lc-steps li:not(:last-child)::after{content:'↓';right:auto;left:50%;top:auto;bottom:-1.3rem;transform:translateX(-50%)}
 }
+/* profile: business areas under career design */
+.biz-areas{list-style:none;margin-top:.6em;display:flex;flex-direction:column;gap:.35em}
+.biz-areas li{display:flex;gap:.7em;align-items:baseline;font-size:.92em;color:var(--s2)}
+.biz-areas li::before{content:'—';color:var(--gold);font-family:var(--eng)}
