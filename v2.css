@@ -236,3 +236,10 @@
 .biz-areas{list-style:none;margin-top:.6em;display:flex;flex-direction:column;gap:.35em}
 .biz-areas li{display:flex;gap:.7em;align-items:baseline;font-size:.92em;color:var(--s2)}
 .biz-areas li::before{content:'—';color:var(--gold);font-family:var(--eng)}
+
+/* 事業構造フロー：夢・目標 → キャリアデザイン事業 → 自己実現 */
+.biz-flow{display:flex;flex-direction:column;align-items:stretch}
+.biz-flow .biz-arw{display:block;text-align:center;font-family:var(--eng);font-size:1.3rem;color:var(--gold);line-height:1;margin:.55em 0}
+.biz-node{text-align:center;border:1px solid var(--bord2);background:var(--ink);padding:1em 1.2em;font-family:var(--serif);font-size:1.05rem;letter-spacing:.14em;color:var(--s0)}
+.biz-node .pt-en{display:block;font-family:var(--eng);font-style:italic;font-size:.82rem;letter-spacing:.12em;color:var(--gold);margin-bottom:.25em}
+.biz-goal{border-color:rgba(205,189,136,.6);background:linear-gradient(160deg,var(--mid),var(--deep))}
