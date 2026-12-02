@@ -666,3 +666,6 @@ select.fi{width:100%;text-overflow:ellipsis}
 /* recruit: growth & fulfillment / your future */
 .bond .cm2-label{margin-bottom:.8em}
 .kwh.gf b{letter-spacing:.14em;font-size:1.25rem}
+/* related companies: two cards */
+.group .grp-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.group .grp-grid{grid-template-columns:1fr}}
