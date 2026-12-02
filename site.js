@@ -34,12 +34,9 @@
     cta=document.createElement('div');
     cta.className='m-cta';
     var isRecruit=!!document.getElementById('position');
-    var isFp=/service\.html/.test(location.pathname);
     cta.innerHTML=isRecruit
       ? '<a class="primary" href="contact.html?type=recruit">エントリーする →</a><a href="tel:0367668441">電話で問い合わせ</a>'
-      : isFp
-        ? '<a class="primary" href="contact.html">無料相談を申し込む →</a><a href="tel:0367668441">電話する</a>'
-        : '<a class="primary" href="recruit.html">採用情報を見る →</a><a href="contact.html">お問い合わせ</a>';
+      : '<a class="primary" href="recruit.html">採用情報を見る →</a><a href="contact.html">お問い合わせ</a>';
     document.body.appendChild(cta);
   }
 
@@ -69,7 +66,7 @@
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
 
-  // deep links (service.html#job-change etc.): align after web fonts settle the layout
+  // deep links (#anchor): align after web fonts settle the layout
   if(location.hash.length>1){
     var target=document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if(target){

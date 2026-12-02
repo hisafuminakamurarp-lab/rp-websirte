@@ -9,6 +9,11 @@
       "source": "/career.html",
       "destination": "/recruit.html",
       "permanent": true
+    },
+    {
+      "source": "/service.html",
+      "destination": "https://rp-finance-office.vercel.app/life.html",
+      "statusCode": 301
     }
   ],
   "headers": [
