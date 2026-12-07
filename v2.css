@@ -357,3 +357,11 @@
 @media(max-width:600px){.ab-fig{aspect-ratio:4/3;margin-top:2.2rem}}
 /* 会社概要ヒーロー：スマホでも写真を見せる高さに */
 @media(max-width:860px){.phero.ph-company{min-height:60svh!important;justify-content:flex-end}}
+/* 03 1つだけでもOK */
+.bz-single{margin-top:2.4rem;border:1px solid rgba(205,189,136,.45);background:linear-gradient(160deg,rgba(205,189,136,.06),rgba(7,16,31,0));padding:1.8em 2em;text-align:center}
+.bz-single b{display:block;font-family:var(--serif);font-weight:400;font-size:1.12rem;letter-spacing:.08em;color:var(--gold);line-height:1.7}
+.bz-single p{margin:.9em auto 0;max-width:46em;font-size:.86rem;line-height:1.95;color:var(--s2)}
+.bz-single-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.8em 2.2em}
+.bz-single-links a{color:var(--s0);font-size:.84rem;letter-spacing:.08em;border-bottom:1px solid rgba(205,189,136,.5);padding-bottom:.2em;text-decoration:none}
+.bz-single-links a .arw{margin-left:.5em;color:var(--gold)}
+@media(max-width:600px){.bz-single{padding:1.5em 1.2em;text-align:left}.bz-single b{font-size:1.02rem}.bz-single-links{flex-direction:column;align-items:flex-start}}
