@@ -70,7 +70,7 @@
 .v2-group span{display:block;margin-top:.3em;font-size:.82rem;color:var(--s2)}
 
 /* contact: two doors */
-.v2-doors{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;text-align:left}
+.v2-doors{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;text-align:left}
 .v2-doors a{display:block;border:1px solid var(--bord2);padding:2em 2em 1.8em;background:rgba(7,16,31,.5);transition:border-color .35s,transform .35s}
 .v2-doors a:hover{border-color:var(--gold);transform:translateY(-3px)}
 .v2-doors .en{font-family:var(--eng);font-style:italic;font-size:1.5rem;color:var(--s0)}
@@ -365,3 +365,4 @@
 .bz-single-links a{color:var(--s0);font-size:.84rem;letter-spacing:.08em;border-bottom:1px solid rgba(205,189,136,.5);padding-bottom:.2em;text-decoration:none}
 .bz-single-links a .arw{margin-left:.5em;color:var(--gold)}
 @media(max-width:600px){.bz-single{padding:1.5em 1.2em;text-align:left}.bz-single b{font-size:1.02rem}.bz-single-links{flex-direction:column;align-items:flex-start}}
+@media(min-width:861px) and (max-width:1100px){.v2-doors{gap:1rem}.v2-doors a{padding:1.7em 1.4em 1.6em}}
