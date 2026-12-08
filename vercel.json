@@ -12,7 +12,7 @@
     },
     {
       "source": "/service.html",
-      "destination": "https://rp-finance-office.vercel.app/life.html",
+      "destination": "https://rp-finance-office.vercel.app/service.html",
       "statusCode": 301
     }
   ],
